@@ -6,7 +6,7 @@ End-to-end data analytics project using **SQL Server**, **Python (Pandas & NumPy
 
 ## Dashboard Preview
 
-![E-Commerce Customer Retention Dashboard](report_view/final_report_view.png)
+![E-Commerce Customer Retention Dashboard](report_view/e-commerce_final_report_view.png)
 
 ---
 
